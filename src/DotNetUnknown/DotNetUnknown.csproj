@@ -5,7 +5,7 @@
         <TargetFramework>net10.0</TargetFramework>
         <ImplicitUsings>enable</ImplicitUsings>
         <Nullable>enable</Nullable>
-        <MicrosoftAspNetCoreVersion>10.0.15</MicrosoftAspNetCoreVersion>
+        <MicrosoftAspNetCoreVersion>10.0.16</MicrosoftAspNetCoreVersion>
         <MicrosoftExtensionsVersion>10.0.15</MicrosoftExtensionsVersion>
     </PropertyGroup>
 
